@@ -30,7 +30,7 @@ void key_process(uint32_t key_value, uint32_t press_time)
 			if (press_time >= p_key_fun->stop_press_threshold)
 			{
 				// 如果到了长按的截止时间，关闭LED，表示不发送信号
-				hal_gpio_set_port(SINGLE_LED_GPIO_INDEX, GPIO_OUTPUT, 0x0);
+				hal_gpio_set_port(SINGLE_LED_GPIO_INDEX, GPIO_OUTPUT, LED_OFF_LEVEL); // 关闭led
 				return;
 			}
 			else if (press_time >= p_key_fun->long_press_threshold)

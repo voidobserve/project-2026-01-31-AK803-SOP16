@@ -18,8 +18,8 @@
 #define GNDB										(1<<20)
 	
 #if(HW_DETECT_TYPE == RC_SCAN_28KEY_TYPE)			
-#define INPUT_GPIO_BITS								(BIT0 | BIT3 | BIT4 | BIT5 )
-#define OTPUT_GPIO_BITS								(BIT1 | BIT2 | BIT6 | BIT7 | BIT10 | GNDB)
+#define INPUT_GPIO_BITS								( BIT3 | BIT4 | BIT5 | BIT6 )
+#define OTPUT_GPIO_BITS								( BIT0 | BIT1 | BIT2 | BIT7 | BIT9 | BIT10 | GNDB )
 
 #elif(HW_DETECT_TYPE == RC_SCAN_04KEY_TYPE)			
 #define INPUT_GPIO_BITS								(BIT4 | BIT6 | BIT7)

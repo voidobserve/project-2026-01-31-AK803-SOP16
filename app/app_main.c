@@ -244,6 +244,9 @@ void main(void)
 			// 配置LED端口为输入下拉
 			sys_set_port_mux(PAD_MUX_BASE_ADDR + (SINGLE_LED_GPIO_INDEX << 2), (PAD_MUX_FUNCTION_0 | 0x01)); // 功能--作为GPIO，使能下拉，禁止上拉
 			gpio_set_bit_direction(1 << SINGLE_LED_GPIO_INDEX, GPIO_INPUT);									 // 输入模式
+			// sys_set_port_mux(PAD_MUX_BASE_ADDR + (SINGLE_LED_GPIO_INDEX << 2), (PAD_MUX_FUNCTION_0 | 0x03)); // 功能--作为GPIO，禁止上下拉
+			// gpio_set_bit_direction(1 << SINGLE_LED_GPIO_INDEX, GPIO_OUTPUT);								 // 输出模式
+			// hal_gpio_set_port(SINGLE_LED_GPIO_INDEX, GPIO_OUTPUT, 0x01);									 // 输出高电平
 
 			// 进入休眠，唤醒是重新跑main函数的
 			sys_sleep_down();

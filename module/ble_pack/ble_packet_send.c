@@ -384,7 +384,7 @@ uint8_t ble_packet_send()
 	// uint16_t tx_count = ret_mem_data.tx_count;
 	uint8_t channel_switch = 0;
 
-	hal_gpio_set_port(SINGLE_LED_GPIO_INDEX, GPIO_OUTPUT, 0x1);
+	hal_gpio_set_port(SINGLE_LED_GPIO_INDEX, GPIO_OUTPUT, LED_ON_LEVEL); // 灯亮
 
 	// validation check,if group index get error,reset as master group index
 	*group_index = (*group_index > GROUP_INDEX_MAX) ? 0x00 : *group_index;

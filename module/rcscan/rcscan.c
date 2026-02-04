@@ -144,7 +144,7 @@ scaned_key_label:
 	{
 		key_info.pressed_time = 0x0;
 		// power off led
-		hal_gpio_set_port(SINGLE_LED_GPIO_INDEX, GPIO_OUTPUT, 0x0);
+		hal_gpio_set_port(SINGLE_LED_GPIO_INDEX, GPIO_OUTPUT, LED_OFF_LEVEL); //  
 	}
 
 	key_info.last_key = scaned_key;

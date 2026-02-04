@@ -5,40 +5,41 @@
 #if (PRODUCT_SELECTION == RMT_LMP_PUBLIC_KEY_VALUE_28KEY)
 const str_key_fun keys_func_table[KEYS_FUNCTION_NUM] =
 	{
-		{(BIT1 | BIT3), 5, direct_key_value, {0x11}, SEND_BEACON_MAX_TIMES, direct_key_value, {0x11}, SEND_BEACON_MAX_TIMES, 60000},
-		{(BIT1 | BIT4), 5, direct_key_value, {0x12}, SEND_BEACON_MAX_TIMES, direct_key_value, {0x12}, SEND_BEACON_MAX_TIMES, 60000},
-		{(BIT1 | BIT5), 5, direct_key_value, {0x13}, SEND_BEACON_MAX_TIMES, direct_key_value, {0x13}, SEND_BEACON_MAX_TIMES, 60000},
-		{(BIT1 | BIT6), 5, direct_key_value, {0x14}, SEND_BEACON_MAX_TIMES, direct_key_value, {0x14}, SEND_BEACON_MAX_TIMES, 60000},
+		// 第一行第一列按键（R1C1） ~ 第一行第四列按键（R1C4）
+		{(GNDB | BIT3), 5, direct_key_value, {0x11}, SEND_BEACON_MAX_TIMES, direct_key_value, {0x11}, SEND_BEACON_MAX_TIMES, 60000},
+		{(GNDB | BIT4), 5, direct_key_value, {0x12}, SEND_BEACON_MAX_TIMES, direct_key_value, {0x12}, SEND_BEACON_MAX_TIMES, 60000},
+		{(GNDB | BIT5), 5, direct_key_value, {0x13}, SEND_BEACON_MAX_TIMES, direct_key_value, {0x13}, SEND_BEACON_MAX_TIMES, 60000},
+		{(GNDB | BIT6), 5, direct_key_value, {0x14}, SEND_BEACON_MAX_TIMES, direct_key_value, {0x14}, SEND_BEACON_MAX_TIMES, 60000},
 
-		{(BIT10 | BIT3), 5, direct_key_value, {0x21}, SEND_BEACON_MAX_TIMES, direct_key_value, {0x21}, SEND_BEACON_MAX_TIMES, 60000},
-		{(BIT10 | BIT4), 5, direct_key_value, {0x22}, SEND_BEACON_MAX_TIMES, direct_key_value, {0x22}, SEND_BEACON_MAX_TIMES, 60000},
-		{(BIT10 | BIT5), 5, direct_key_value, {0x23}, SEND_BEACON_MAX_TIMES, direct_key_value, {0x23}, SEND_BEACON_MAX_TIMES, 60000},
-		{(BIT10 | BIT6), 5, direct_key_value, {0x24}, SEND_BEACON_MAX_TIMES, direct_key_value, {0x24}, SEND_BEACON_MAX_TIMES, 60000},
+		{(BIT1 | BIT3), 5, direct_key_value, {0x21}, SEND_BEACON_MAX_TIMES, direct_key_value, {0x21}, SEND_BEACON_MAX_TIMES, 60000},
+		{(BIT1 | BIT4), 5, direct_key_value, {0x22}, SEND_BEACON_MAX_TIMES, direct_key_value, {0x22}, SEND_BEACON_MAX_TIMES, 60000},
+		{(BIT1 | BIT5), 5, direct_key_value, {0x23}, SEND_BEACON_MAX_TIMES, direct_key_value, {0x23}, SEND_BEACON_MAX_TIMES, 60000},
+		{(BIT1 | BIT6), 5, direct_key_value, {0x24}, SEND_BEACON_MAX_TIMES, direct_key_value, {0x24}, SEND_BEACON_MAX_TIMES, 60000},
 
-		{(BIT9 | BIT3), 5, direct_key_value, {0x31}, SEND_BEACON_MAX_TIMES, direct_key_value, {0x31}, SEND_BEACON_MAX_TIMES, 60000},
-		{(BIT9 | BIT4), 5, direct_key_value, {0x32}, SEND_BEACON_MAX_TIMES, direct_key_value, {0x32}, SEND_BEACON_MAX_TIMES, 60000},
-		{(BIT9 | BIT5), 5, direct_key_value, {0x33}, SEND_BEACON_MAX_TIMES, direct_key_value, {0x33}, SEND_BEACON_MAX_TIMES, 60000},
-		{(BIT9 | BIT6), 5, direct_key_value, {0x34}, SEND_BEACON_MAX_TIMES, direct_key_value, {0x34}, SEND_BEACON_MAX_TIMES, 60000},
+		{(BIT10 | BIT3), 5, direct_key_value, {0x31}, SEND_BEACON_MAX_TIMES, direct_key_value, {0x31}, SEND_BEACON_MAX_TIMES, 60000},
+		{(BIT10 | BIT4), 5, direct_key_value, {0x32}, SEND_BEACON_MAX_TIMES, direct_key_value, {0x32}, SEND_BEACON_MAX_TIMES, 60000},
+		{(BIT10 | BIT5), 5, direct_key_value, {0x33}, SEND_BEACON_MAX_TIMES, direct_key_value, {0x33}, SEND_BEACON_MAX_TIMES, 60000},
+		{(BIT10 | BIT6), 5, direct_key_value, {0x34}, SEND_BEACON_MAX_TIMES, direct_key_value, {0x34}, SEND_BEACON_MAX_TIMES, 60000},
 
-		{(BIT2 | BIT3), 5, direct_key_value, {0x41}, SEND_BEACON_MAX_TIMES, direct_key_value, {0x41}, SEND_BEACON_MAX_TIMES, 60000},
-		{(BIT2 | BIT4), 5, direct_key_value, {0x42}, SEND_BEACON_MAX_TIMES, direct_key_value, {0x42}, SEND_BEACON_MAX_TIMES, 60000},
-		{(BIT2 | BIT5), 5, direct_key_value, {0x43}, SEND_BEACON_MAX_TIMES, direct_key_value, {0x43}, SEND_BEACON_MAX_TIMES, 60000},
-		{(BIT2 | BIT6), 5, direct_key_value, {0x44}, SEND_BEACON_MAX_TIMES, direct_key_value, {0x44}, SEND_BEACON_MAX_TIMES, 60000},
+		{(BIT7 | BIT3), 5, direct_key_value, {0x41}, SEND_BEACON_MAX_TIMES, direct_key_value, {0x41}, SEND_BEACON_MAX_TIMES, 60000},
+		{(BIT7 | BIT4), 5, direct_key_value, {0x42}, SEND_BEACON_MAX_TIMES, direct_key_value, {0x42}, SEND_BEACON_MAX_TIMES, 60000},
+		{(BIT7 | BIT5), 5, direct_key_value, {0x43}, SEND_BEACON_MAX_TIMES, direct_key_value, {0x43}, SEND_BEACON_MAX_TIMES, 60000},
+		{(BIT7 | BIT6), 5, direct_key_value, {0x44}, SEND_BEACON_MAX_TIMES, direct_key_value, {0x44}, SEND_BEACON_MAX_TIMES, 60000},
 
-		{(BIT0 | BIT3), 5, direct_key_value, {0x51}, SEND_BEACON_MAX_TIMES, direct_key_value, {0x51}, SEND_BEACON_MAX_TIMES, 60000},
-		{(BIT0 | BIT4), 5, direct_key_value, {0x52}, SEND_BEACON_MAX_TIMES, direct_key_value, {0x52}, SEND_BEACON_MAX_TIMES, 60000},
-		{(BIT0 | BIT5), 5, direct_key_value, {0x53}, SEND_BEACON_MAX_TIMES, direct_key_value, {0x53}, SEND_BEACON_MAX_TIMES, 60000},
-		{(BIT0 | BIT6), 5, direct_key_value, {0x54}, SEND_BEACON_MAX_TIMES, direct_key_value, {0x54}, SEND_BEACON_MAX_TIMES, 60000},
+		{(BIT2 | BIT3), 5, direct_key_value, {0x51}, SEND_BEACON_MAX_TIMES, direct_key_value, {0x51}, SEND_BEACON_MAX_TIMES, 60000},
+		{(BIT2 | BIT4), 5, direct_key_value, {0x52}, SEND_BEACON_MAX_TIMES, direct_key_value, {0x52}, SEND_BEACON_MAX_TIMES, 60000},
+		{(BIT2 | BIT5), 5, direct_key_value, {0x53}, SEND_BEACON_MAX_TIMES, direct_key_value, {0x53}, SEND_BEACON_MAX_TIMES, 60000},
+		{(BIT2 | BIT6), 5, direct_key_value, {0x54}, SEND_BEACON_MAX_TIMES, direct_key_value, {0x54}, SEND_BEACON_MAX_TIMES, 60000},
 
-		{(BIT7 | BIT3), 5, direct_key_value, {0x61}, SEND_BEACON_MAX_TIMES, direct_key_value, {0x61}, SEND_BEACON_MAX_TIMES, 60000},
-		{(BIT7 | BIT4), 5, direct_key_value, {0x62}, SEND_BEACON_MAX_TIMES, direct_key_value, {0x62}, SEND_BEACON_MAX_TIMES, 60000},
-		{(BIT7 | BIT5), 5, direct_key_value, {0x63}, SEND_BEACON_MAX_TIMES, direct_key_value, {0x63}, SEND_BEACON_MAX_TIMES, 60000},
-		{(BIT7 | BIT6), 5, direct_key_value, {0x64}, SEND_BEACON_MAX_TIMES, direct_key_value, {0x64}, SEND_BEACON_MAX_TIMES, 60000},
+		{(BIT9 | BIT3), 5, direct_key_value, {0x61}, SEND_BEACON_MAX_TIMES, direct_key_value, {0x61}, SEND_BEACON_MAX_TIMES, 60000},
+		{(BIT9 | BIT4), 5, direct_key_value, {0x62}, SEND_BEACON_MAX_TIMES, direct_key_value, {0x62}, SEND_BEACON_MAX_TIMES, 60000},
+		{(BIT9 | BIT5), 5, direct_key_value, {0x63}, SEND_BEACON_MAX_TIMES, direct_key_value, {0x63}, SEND_BEACON_MAX_TIMES, 60000},
+		{(BIT9 | BIT6), 5, direct_key_value, {0x64}, SEND_BEACON_MAX_TIMES, direct_key_value, {0x64}, SEND_BEACON_MAX_TIMES, 60000},
 
-		{(GNDB | BIT3), 5, direct_key_value, {0x01}, SEND_BEACON_MAX_TIMES, direct_key_value, {0x01}, SEND_BEACON_MAX_TIMES, 60000},
-		{(GNDB | BIT4), 5, direct_key_value, {0x02}, SEND_BEACON_MAX_TIMES, direct_key_value, {0x02}, SEND_BEACON_MAX_TIMES, 60000},
-		{(GNDB | BIT5), 5, direct_key_value, {0x03}, SEND_BEACON_MAX_TIMES, direct_key_value, {0x03}, SEND_BEACON_MAX_TIMES, 60000},
-		{(GNDB | BIT6), 5, direct_key_value, {0x04}, SEND_BEACON_MAX_TIMES, direct_key_value, {0x04}, SEND_BEACON_MAX_TIMES, 60000},
+		{(BIT0 | BIT3), 5, direct_key_value, {0x01}, SEND_BEACON_MAX_TIMES, direct_key_value, {0x01}, SEND_BEACON_MAX_TIMES, 60000},
+		{(BIT0 | BIT4), 5, direct_key_value, {0x02}, SEND_BEACON_MAX_TIMES, direct_key_value, {0x02}, SEND_BEACON_MAX_TIMES, 60000},
+		{(BIT0 | BIT5), 5, direct_key_value, {0x03}, SEND_BEACON_MAX_TIMES, direct_key_value, {0x03}, SEND_BEACON_MAX_TIMES, 60000},
+		{(BIT0 | BIT6), 5, direct_key_value, {0x04}, SEND_BEACON_MAX_TIMES, direct_key_value, {0x04}, SEND_BEACON_MAX_TIMES, 60000},
 };
 #elif (PRODUCT_SELECTION == RMT_LMP_PUBLIC_KEY_VALUE_04KEY)
 const str_key_fun keys_func_table[KEYS_FUNCTION_NUM] =

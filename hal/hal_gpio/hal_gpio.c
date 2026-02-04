@@ -67,7 +67,8 @@ void hal_gpio_cfg_before_sleep(uint32_t reg_bits)
 				sys_set_port_mux(PAD_MUX_BASE_ADDR + (i << 2), PAD_MUX_FUNCTION_7 | 1);
 		}
 	}
-	hal_gpio_set_port(SINGLE_LED_GPIO_INDEX, GPIO_OUTPUT, 0x0);
+
+	hal_gpio_set_port(SINGLE_LED_GPIO_INDEX, GPIO_OUTPUT, LED_OFF_LEVEL); // 关闭led
 
 	// set as debug io,output 0
 	write_reg(0x40120194, 11);
